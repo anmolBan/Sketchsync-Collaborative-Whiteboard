@@ -1,5 +1,8 @@
 # SketchSync
 
+[![CI](https://github.com/anmolBan/Sketchsync-Collaborative-Whiteboard/actions/workflows/ci.yml/badge.svg)](https://github.com/anmolBan/Sketchsync-Collaborative-Whiteboard/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 SketchSync is a real-time collaborative whiteboard built as a Turborepo monorepo. It combines a polished Next.js frontend, JWT-based authentication, an Express API, a WebSocket collaboration server, PostgreSQL persistence through Prisma, and Redis-backed background jobs for saving chats and canvas state.
 
 The main product experience lives in `apps/white-board`, where users can sign up, create or join rooms, draw together on an Excalidraw-powered canvas, and chat live inside the same workspace.
@@ -457,3 +460,11 @@ This project is a strong full-stack collaboration app because it combines:
 - a clean monorepo structure with shared packages
 
 It is a solid foundation for features like presence, invite links, board history, access roles, exports, and richer multiplayer collaboration.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE) © Anmol Bansal
